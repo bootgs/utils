@@ -108,7 +108,7 @@
     "@stylistic/eslint-plugin": "^6.0.1",
     "@types/eslint-plugin-security": "^3.0.1",
     "@types/google-apps-script": "^2.0.15",
-    "@types/node": "^25.0.9",
+    "@types/node": "^26.6.10",
     "@vitest/coverage-v8": "^4.1.12",
     "eslint": "^9.39.2",
     "eslint-config-prettier": "^10.1.8",
