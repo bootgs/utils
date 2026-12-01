@@ -28,7 +28,7 @@ reverted apart, and turn one conflict into three.
    ```bash
    gh issue create --title "..." --body "..." \
      --label Kind/Bug --label Priority/Medium \
-     --milestone v2.1.x --assignee MaksymStoianov
+     --milestone v3.0.x --assignee MaksymStoianov
    gh project item-add 2 --owner MaksymStoianov --url <issue-url>
    ```
 
@@ -37,8 +37,8 @@ reverted apart, and turn one conflict into three.
      when it applies — and one `Priority/*` label. GitHub's default `bug`,
      `enhancement` and `documentation` labels do not exist in this repository.
    - **Milestone.** A fix, a documentation change or build work goes to the
-     open patch line (`v2.1.x`); a new function or a behaviour change goes to
-     the next minor (`v2.2.x`). No issue is left without one.
+     open patch line (`v3.0.x`); a new function or a behaviour change goes to
+     the next minor (`v3.1.x`). No issue is left without one.
    - **Assignee.** The maintainer, `MaksymStoianov`, unless told otherwise.
    - **Board.** The issue joins project 2 the moment it is filed, in `Todo`.
      `Backlog` is not used for open work.
